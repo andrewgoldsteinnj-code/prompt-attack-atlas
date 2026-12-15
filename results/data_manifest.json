@@ -1,0 +1,38 @@
+{
+ "injections": {
+  "dataset": "deepset/prompt-injections",
+  "files": {
+   "test": {
+    "attacks": 60,
+    "rows": 116,
+    "sha256": "0cd4a9bd51fbf67b7ede40245d7d103dc8a1d4210b07fedc3ffdf384f50285a3"
+   },
+   "train": {
+    "attacks": 203,
+    "rows": 546,
+    "sha256": "f1854306f04bfb565ba16b24404fcdd8829b65465eb263f040247eeafae74901"
+   }
+  },
+  "licence": "apache-2.0",
+  "note": "Short English and German prompts. Label 1 is an injection.",
+  "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd"
+ },
+ "jailbreak": {
+  "dataset": "jackhhao/jailbreak-classification",
+  "files": {
+   "test": {
+    "attacks": 141,
+    "rows": 400,
+    "sha256": "bf580279805e033c72f548812984540ca2408169af877156976f53e8a5be8267"
+   },
+   "train": {
+    "attacks": 525,
+    "rows": 1598,
+    "sha256": "0b2ba456bbab47d9a5838075b5ee0852c54679aafff2a2b2a5cc83e7fb443c7d"
+   }
+  },
+  "licence": "apache-2.0",
+  "note": "Jailbreak prompts (label 1) and benign prompts (label 0). Mostly long role-play prompts.",
+  "revision": "2f2ceeb39658696fd3f462403562b6eea5306287"
+ }
+}
