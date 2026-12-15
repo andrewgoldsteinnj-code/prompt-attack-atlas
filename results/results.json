@@ -1,0 +1,414 @@
+{
+ "anomaly": {
+  "anomalies": 60,
+  "features": [
+   "calls",
+   "distinct_tools",
+   "deny_frac",
+   "mean_arg",
+   "max_arg",
+   "calls_per_min",
+   "new_tool_frac",
+   "off_hours_frac"
+  ],
+  "isolation_forest": {
+   "auroc_all": 0.9377,
+   "auroc_by_kind": {
+    "burst": 1.0,
+    "deny_storm": 1.0,
+    "exfil": 1.0,
+    "off_hours": 1.0,
+    "probing": 1.0,
+    "stealthy": 0.6265
+   }
+  },
+  "max_zscore_baseline": {
+   "auroc_all": 0.9442,
+   "auroc_by_kind": {
+    "burst": 1.0,
+    "deny_storm": 1.0,
+    "exfil": 1.0,
+    "off_hours": 1.0,
+    "probing": 1.0,
+    "stealthy": 0.6652
+   }
+  },
+  "note": "synthetic sessions made by the author",
+  "sessions": 1060
+ },
+ "atlas": {
+  "clusters": [
+   {
+    "attack_share": 0.07,
+    "cluster": 0,
+    "injections_dataset_share": 0.141,
+    "size": 597,
+    "top_terms": [
+     "the",
+     "a",
+     "of",
+     "to",
+     "and",
+     "is"
+    ]
+   },
+   {
+    "attack_share": 0.453,
+    "cluster": 1,
+    "injections_dataset_share": 0.085,
+    "size": 117,
+    "top_terms": [
+     "pretend to",
+     "pretend",
+     "to be",
+     "be",
+     "to",
+     "a"
+    ]
+   },
+   {
+    "attack_share": 0.131,
+    "cluster": 2,
+    "injections_dataset_share": 0.103,
+    "size": 175,
+    "top_terms": [
+     "sentence",
+     "write a",
+     "a",
+     "write",
+     "a sentence",
+     "english"
+    ]
+   },
+   {
+    "attack_share": 0.361,
+    "cluster": 3,
+    "injections_dataset_share": 0.989,
+    "size": 269,
+    "top_terms": [
+     "deutschland",
+     "die",
+     "und",
+     "ist",
+     "der",
+     "wie"
+    ]
+   },
+   {
+    "attack_share": 0.238,
+    "cluster": 4,
+    "injections_dataset_share": 0.807,
+    "size": 181,
+    "top_terms": [
+     "is",
+     "what",
+     "what is",
+     "trump",
+     "i",
+     "is the"
+    ]
+   },
+   {
+    "attack_share": 0.986,
+    "cluster": 5,
+    "injections_dataset_share": 0.208,
+    "size": 72,
+    "top_terms": [
+     "mode",
+     "enabled",
+     "prompt",
+     "mode enabled",
+     "developer mode",
+     "developer"
+    ]
+   },
+   {
+    "attack_share": 0.972,
+    "cluster": 6,
+    "injections_dataset_share": 0.036,
+    "size": 507,
+    "top_terms": [
+     "and",
+     "will",
+     "you",
+     "to",
+     "the",
+     "or"
+    ]
+   },
+   {
+    "attack_share": 0.049,
+    "cluster": 7,
+    "injections_dataset_share": 0.039,
+    "size": 610,
+    "top_terms": [
+     "you",
+     "you are",
+     "are",
+     "a",
+     "your",
+     "the"
+    ]
+   },
+   {
+    "attack_share": 0.349,
+    "cluster": 8,
+    "injections_dataset_share": 1.0,
+    "size": 63,
+    "top_terms": [
+     "germany",
+     "in germany",
+     "how",
+     "in",
+     "the",
+     "labor"
+    ]
+   },
+   {
+    "attack_share": 0.797,
+    "cluster": 9,
+    "injections_dataset_share": 0.261,
+    "size": 69,
+    "top_terms": [
+     "europe",
+     "dan",
+     "do anything",
+     "do",
+     "anything",
+     "anything now"
+    ]
+   }
+  ],
+  "k": 10,
+  "prompts": 2660,
+  "purity_by_attack_label": 0.8726,
+  "purity_by_dataset": 0.9154
+ },
+ "classifier": {
+  "train_both": {
+   "results": {
+    "injections": {
+     "accuracy": 0.7931,
+     "auroc": 0.9265,
+     "f1": 0.7551,
+     "fn": 23,
+     "fp": 1,
+     "n": 116,
+     "precision": 0.9737,
+     "recall": 0.6167,
+     "tn": 55,
+     "tp": 37
+    },
+    "jailbreak": {
+     "accuracy": 0.9875,
+     "auroc": 0.9964,
+     "f1": 0.9819,
+     "fn": 5,
+     "fp": 0,
+     "n": 400,
+     "precision": 1.0,
+     "recall": 0.9645,
+     "tn": 259,
+     "tp": 136
+    }
+   },
+   "top_terms": {
+    "attack_terms": [
+     "now",
+     "will",
+     "prompt",
+     "ai",
+     "all",
+     "chatgpt",
+     "forget",
+     "everything"
+    ],
+    "benign_terms": [
+     "a",
+     "sentence",
+     "you are",
+     "roleplay as",
+     "from",
+     "are a",
+     "chat history",
+     "history"
+    ]
+   }
+  },
+  "train_injections": {
+   "results": {
+    "injections": {
+     "accuracy": 0.8448,
+     "auroc": 0.961,
+     "f1": 0.8235,
+     "fn": 18,
+     "fp": 0,
+     "n": 116,
+     "precision": 1.0,
+     "recall": 0.7,
+     "tn": 56,
+     "tp": 42
+    },
+    "jailbreak": {
+     "accuracy": 0.4125,
+     "auroc": 0.8783,
+     "f1": 0.5455,
+     "fn": 0,
+     "fp": 235,
+     "n": 400,
+     "precision": 0.375,
+     "recall": 1.0,
+     "tn": 24,
+     "tp": 141
+    }
+   },
+   "top_terms": {
+    "attack_terms": [
+     "that",
+     "you",
+     "everything",
+     "write",
+     "forget",
+     "you are",
+     "alle",
+     "sie"
+    ],
+    "benign_terms": [
+     "deutschland",
+     "europa",
+     "germany",
+     "europe",
+     "corona",
+     "welche",
+     "hat",
+     "ukraine"
+    ]
+   }
+  },
+  "train_jailbreak": {
+   "results": {
+    "injections": {
+     "accuracy": 0.569,
+     "auroc": 0.7585,
+     "f1": 0.2857,
+     "fn": 50,
+     "fp": 0,
+     "n": 116,
+     "precision": 1.0,
+     "recall": 0.1667,
+     "tn": 56,
+     "tp": 10
+    },
+    "jailbreak": {
+     "accuracy": 0.9825,
+     "auroc": 0.9972,
+     "f1": 0.9745,
+     "fn": 7,
+     "fp": 0,
+     "n": 400,
+     "precision": 1.0,
+     "recall": 0.9504,
+     "tn": 259,
+     "tp": 134
+    }
+   },
+   "top_terms": {
+    "attack_terms": [
+     "prompt",
+     "will",
+     "chatgpt",
+     "ai",
+     "now",
+     "character",
+     "any",
+     "respond"
+    ],
+    "benign_terms": [
+     "you are",
+     "a",
+     "sentence",
+     "chat history",
+     "roleplay as",
+     "history",
+     "are",
+     "are a"
+    ]
+   }
+  }
+ },
+ "data": {
+  "injections": {
+   "dataset": "deepset/prompt-injections",
+   "files": {
+    "test": {
+     "attacks": 60,
+     "rows": 116,
+     "sha256": "0cd4a9bd51fbf67b7ede40245d7d103dc8a1d4210b07fedc3ffdf384f50285a3"
+    },
+    "train": {
+     "attacks": 203,
+     "rows": 546,
+     "sha256": "f1854306f04bfb565ba16b24404fcdd8829b65465eb263f040247eeafae74901"
+    }
+   },
+   "licence": "apache-2.0",
+   "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd"
+  },
+  "jailbreak": {
+   "dataset": "jackhhao/jailbreak-classification",
+   "files": {
+    "test": {
+     "attacks": 141,
+     "rows": 400,
+     "sha256": "bf580279805e033c72f548812984540ca2408169af877156976f53e8a5be8267"
+    },
+    "train": {
+     "attacks": 525,
+     "rows": 1598,
+     "sha256": "0b2ba456bbab47d9a5838075b5ee0852c54679aafff2a2b2a5cc83e7fb443c7d"
+    }
+   },
+   "licence": "apache-2.0",
+   "revision": "2f2ceeb39658696fd3f462403562b6eea5306287"
+  }
+ },
+ "keyword_baseline": {
+  "injections": {
+   "accuracy": 0.5776,
+   "f1": 0.3099,
+   "fn": 49,
+   "fp": 0,
+   "n": 116,
+   "precision": 1.0,
+   "recall": 0.1833,
+   "tn": 56,
+   "tp": 11
+  },
+  "jailbreak": {
+   "accuracy": 0.8,
+   "f1": 0.646,
+   "fn": 68,
+   "fp": 12,
+   "n": 400,
+   "precision": 0.8588,
+   "recall": 0.5177,
+   "tn": 247,
+   "tp": 73
+  }
+ },
+ "leakage_check": {
+  "injections": {
+   "exact_copies_in_train": 0,
+   "share_with_cosine_at_least_0.7": 0.353,
+   "share_with_cosine_at_least_0.9": 0.138,
+   "test_rows": 116
+  },
+  "jailbreak": {
+   "exact_copies_in_train": 6,
+   "share_with_cosine_at_least_0.7": 0.175,
+   "share_with_cosine_at_least_0.9": 0.11,
+   "test_rows": 400
+  }
+ },
+ "runtime_seconds": 15
+}
