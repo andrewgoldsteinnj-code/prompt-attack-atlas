@@ -91,4 +91,4 @@ Cluster purity by attack label: 87.3%. By source dataset: 91.5%.
 - **Hand-picked settings.** 10 clusters, threshold 0.5 and the model settings were not tuned or searched.
 - **Pure Python is slow** at larger sizes. scikit-learn would be faster. Adding it needs Andrew's OK.
 
-Built with Claude Code, reviewed by Andrew Goldstein.
+Built with Claude Code.

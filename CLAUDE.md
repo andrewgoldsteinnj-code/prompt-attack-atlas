@@ -11,7 +11,7 @@ Read DECISIONS.md before starting work. Log finished work in PROGRESS.md.
 - Report weak and negative results. Do not tune settings to improve a number, and say when a number is flattered (see the leakage check).
 - Synthetic data is labeled synthetic. Never present it as real logs.
 - Plain writing: no em dashes, no filler. A test checks the em dash rule.
-- The README says it was built with Claude Code and reviewed by Andrew Goldstein, and lists known limits.
+- The README says it was built with Claude Code and lists known limits.
 - Andrew reviews and merges every change. Small and done beats big. New ideas go in NEXT.md.
 
 ## Workflow
