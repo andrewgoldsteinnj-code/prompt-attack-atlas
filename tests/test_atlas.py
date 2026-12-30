@@ -137,4 +137,4 @@ def test_no_em_dashes_and_credit():
     for f in list(ROOT.glob("*.md")) + list(ROOT.glob("atlas/*.py")) + list(ROOT.glob("tests/*.py")):
         assert bad not in f.read_text(), f.name
     t = (ROOT / "README.md").read_text()
-    assert "Built with Claude Code, reviewed by Andrew Goldstein" in t and "Known limits" in t
+    assert "Built with Claude Code." in t and "reviewed by Andrew" not in t and "Known limits" in t
